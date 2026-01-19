@@ -1,0 +1,176 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : 28 de jan. de 2025, 12:57:07
+    Author     : t1091905
+*/
+
+@font-face {
+    font-family: "BancoDoBrasilLight";
+    src: url(../fonts/BancoDoBrasilTextos-Light.ttf) format('truetype');
+}
+@font-face {
+    font-family: "BancoDoBrasilRegular";
+    src: url(../fonts/BancoDoBrasilTextos-Regular.ttf) format('truetype');
+}
+@font-face {
+    font-family: "BancoDoBrasilBold";
+    src: url(../fonts/BancoDoBrasilTextos-Bold.ttf) format('truetype');
+}
+@font-face {
+    font-family: "BancoDoBrasilXBold";
+    src: url(../fonts/BancoDoBrasilTextos-XBold.ttf) format('truetype');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f1f1f1;
+    font-family: "BancoDoBrasilRegular", sans-serif;
+}
+
+/* Classes utilitárias */
+
+.bg-azul-banco {
+    background-color: #465EFF !important;
+}
+
+.bg-azul-escuro-banco {
+    background-color: #3333BD !important;
+}
+
+.bg-azul-claro {
+    background-color: #AFDDFF !important;
+}
+
+.text-azul-banco {
+    color: #465EFF !important;
+}
+
+.text-azul-escuro-banco {
+    color: #3333BD !important;
+}
+
+.text-preto {
+    color: #313131 !important;
+}
+
+.text-cinza {
+    color: rgba(49, 49, 49, 0.7);
+}
+
+.border-azul-banco {
+    border-color: #465EFF !important;
+}
+
+
+
+
+/* Estilização */
+header {
+    height: 80px;
+}
+
+main {
+    height: calc(100vh - 80px);
+}
+
+img.logo-bb {
+    width: 32px;
+    height: 32px;
+}
+
+img.icone-card {
+    height: 60px;
+    width: 60px;
+}
+
+.disabled-link {
+    background-color: rgba(0, 0, 0, 0.2);
+    cursor: not-allowed;
+}
+
+.custom-modal-backdrop {
+    background-color: #fff;
+}
+
+#formularioProjecao {
+    font-size: 14px;
+}
+
+.fixed-width {
+    min-width: 120px !important;
+}
+
+.fixed-width-subitem, .fixed-width-responsavel, .fixed-width-empresa {
+    min-width: 400px !important;
+}
+
+.fixed-width-total, .fixed-width-diferenca, .fixed-width-orcamento, .fixed-width-total-ano, .fixed-width-natureza, .fixed-width-situacao, .fixed-width-alcada  {
+    min-width: 150px !important;
+}
+
+.fixed-width-justificativa, .fixed-width-data {
+    min-width: 220px !important;
+}
+
+.fixed-width-prefixo, .fixed-width-tipo {
+    min-width: 100px !important;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+a.btn-menu:hover {
+    color: #8a8a8a;
+    background-color: #ececec;
+} 
+
+.btn-ativo {
+    color: #465EFF;
+    background-color: rgba(70, 94, 255, 0.25) !important;
+}
+
+#btnOpen, #btnClose {
+    cursor: pointer;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+select.form-select {
+    position: relative;
+    z-index: 9999;
+}
+
+.fixed-width-text, .fixed-width-data {
+    min-width: 220px !important;
+}
+
+/*.toggle-icon {
+    display: inline-block;
+    transition: transform 0.3s ease;
+    margin-right: 8px;
+}
+
+.toggle-icon.rotated {
+    transform: rotate(90deg);  Triângulo apontando para baixo 
+}
+
+.submenu {
+    display: none;
+    padding-left: 20px;
+}*/
+
